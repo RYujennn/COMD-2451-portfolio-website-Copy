@@ -1,0 +1,119 @@
+/* Shared styles for the four portfolio pages */
+body {
+  margin: 0;
+  background-color: #f7f5f0;
+  color: #202124;
+  font-family: Inter, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Space Grotesk", Arial, sans-serif;
+  font-weight: bold;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+h1 { font-size: 26px; margin: 0; }
+h2 { font-size: 32px; margin: 0; }
+h3 { font-size: 26px; margin: 8px 0; }
+h4 { font-size: 20px; margin: 20px 0 8px; }
+p { margin: 8px 0 20px; }
+a { color: #4338ca; text-decoration: underline; }
+
+header {
+  margin: 30px 0;
+}
+
+header a {
+  color: #202124;
+  text-decoration: none;
+}
+
+nav {
+  text-align: right;
+  font-weight: bold;
+}
+
+nav a {
+  display: inline-block;
+  margin: 4px 0 4px 18px;
+}
+
+nav a:hover, nav .current {
+  color: #4338ca;
+  text-decoration: underline;
+}
+
+/* Gallery and page introductions */
+.intro {
+  margin: 40px 0 16px;
+}
+
+.intro h2 {
+  font-size: 48px;
+}
+
+.intro p, form {
+  max-width: 620px;
+}
+
+img {
+  width: 100%;
+}
+
+.project {
+  margin: 0 0 22px;
+}
+
+.category {
+  color: #4338ca;
+  font-size: 14px;
+  font-weight: bold;
+  margin: 14px 0 0;
+}
+
+/* Contact form and links */
+label {
+  font-weight: bold;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #575964;
+}
+
+.action {
+  display: inline-block;
+  width: auto;
+  background-color: #4338ca;
+  color: #ffffff;
+  font-weight: bold;
+  text-decoration: none;
+  padding: 11px 20px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.action:hover {
+  background-color: #202124;
+  text-decoration: underline;
+}
+
+footer {
+  margin: 40px 0 20px;
+  font-size: 14px;
+}
+
+/* Phone layout */
+@media only screen and (max-width: 600px) {
+  header { margin: 20px 0; }
+  nav { text-align: left; }
+  nav a { margin: 12px 12px 0 0; }
+  .intro { margin: 26px 0 8px; }
+  .intro h2 { font-size: 36px; }
+  .project { margin: 0 0 10px; }
+}
