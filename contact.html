@@ -19,22 +19,52 @@
       </nav>
     </header>
 
-    <section class="w3-container intro">
-      <h2>Contact</h2>
-      <p>Ask me about a project. You can review your question on GitHub before you post it. You need a GitHub account, and posted questions are public.</p>
-    </section>
+    <section class="w3-row-padding intro">
+      <div class="w3-third">
+        <h2>Contact</h2>
+        <p>Have a question about my work or a project in mind? Send me a message and I’ll reply by email.</p>
+      </div>
 
-    <form class="w3-container" action="https://github.com/RYujennn/COMD-2451-portfolio-website-Copy/issues/new">
-      <p>
-        <label for="subject">Subject</label><br>
-        <input type="text" id="subject" name="title" maxlength="180" required>
-      </p>
-      <p>
-        <label for="message">Project question</label><br>
-        <textarea id="message" name="body" rows="6" required></textarea>
-      </p>
-      <input class="action" type="submit" value="Review on GitHub">
-    </form>
+      <div class="w3-twothird">
+        <div class="fcf-body" id="fcf-form">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="8013a76c-ce30-48c2-93de-c65618f1f51f">
+
+            <div class="fcf-form-group">
+              <label for="name" class="fcf-label">Your name</label>
+              <input type="text" id="name" name="name" class="fcf-form-control" required>
+            </div>
+
+            <div class="fcf-form-group">
+              <label for="email" class="fcf-label">Email address</label>
+              <input type="email" id="email" name="email" class="fcf-form-control" required>
+            </div>
+
+            <div class="fcf-form-group">
+              <label for="topic" class="fcf-label">What’s this about?</label>
+              <select id="topic" name="topic" class="fcf-form-control">
+                <option value="General question">General question</option>
+                <option value="Working together">Working together</option>
+                <option value="DKNY City Bag">DKNY City Bag</option>
+                <option value="Pet Care App">Pet Care App</option>
+                <option value="Popcorn Storyboard">Popcorn Storyboard</option>
+                <option value="Chest Press">Chest Press</option>
+              </select>
+            </div>
+
+            <div class="fcf-form-group">
+              <label for="message" class="fcf-label">Message</label>
+              <textarea id="message" name="message" class="fcf-form-control" rows="5" maxlength="3000" required></textarea>
+            </div>
+
+            <button type="submit" class="fcf-btn fcf-btn-primary fcf-btn-lg fcf-btn-block">Send message</button>
+            <div class="fcf-credit">
+              Form layout by <a href="https://www.majesticform.com">MajesticForm</a>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
 
     <footer class="w3-container">
       <p>&copy; Rayan Yedes &nbsp; / &nbsp; <a href="contact.html">Contact Rayan</a></p>
