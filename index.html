@@ -11,7 +11,10 @@
   <div class="w3-content">
     <header class="w3-row-padding">
       <h1 class="w3-half"><a href="index.html">Rayan Yedes</a></h1>
-      <nav class="w3-half">
+      <button type="button" class="hamburger" id="menu-button" aria-controls="menu" aria-expanded="false">
+        <span aria-hidden="true">&#9776;</span> Menu
+      </button>
+      <nav id="menu" class="w3-half">
         <a href="index.html#work" class="current">Work</a>
         <a href="about.html">About</a>
         <a href="resume.html">Résumé</a>
@@ -26,7 +29,7 @@
 
     <section class="w3-row-padding">
       <article class="w3-col s12 m6 l6 project">
-        <a href="assets/dkny-city-bag-300dpi.jpg">
+        <a href="assets/dkny-city-bag-300dpi.jpg" onclick="return openImage(this, 'DKNY City Bag')">
           <img src="assets/dkny-city-bag-300dpi.jpg" alt="Pencil concept of a DKNY handbag in front of a city skyline.">
         </a>
         <p class="category">Advertising</p>
@@ -34,7 +37,7 @@
         <p>A structured handbag anchors the poster. The skyline behind its handles connects the product to New York.</p>
       </article>
       <article class="w3-col s12 m6 l6 project">
-        <a href="assets/pet-care-app-300dpi.jpg">
+        <a href="assets/pet-care-app-300dpi.jpg" onclick="return openImage(this, 'Pet Care App')">
           <img src="assets/pet-care-app-300dpi.jpg" alt="Two phone screens show the PawHub home screen and an adoption profile for Milo.">
         </a>
         <p class="category">Interface design</p>
@@ -45,7 +48,7 @@
 
     <section class="w3-row-padding">
       <article class="w3-col s12 m6 l6 project">
-        <a href="assets/popcorn-storyboard-300dpi.jpg">
+        <a href="assets/popcorn-storyboard-300dpi.jpg" onclick="return openImage(this, 'Popcorn Storyboard')">
           <img src="assets/popcorn-storyboard-300dpi.jpg" alt="A four-panel storyboard of a microwave popcorn bag being heated and served.">
         </a>
         <p class="category">Visual storytelling</p>
@@ -53,7 +56,7 @@
         <p>Four panels follow a bag from the counter to the microwave and finish with a bowl of popped corn.</p>
       </article>
       <article class="w3-col s12 m6 l6 project">
-        <a href="assets/chest-press-300dpi.jpg">
+        <a href="assets/chest-press-300dpi.jpg" onclick="return openImage(this, 'Chest Press')">
           <img src="assets/chest-press-300dpi.jpg" alt="A seated person uses a chest press machine above the words sit, hold, and push.">
         </a>
         <p class="category">Information design</p>
@@ -72,5 +75,18 @@
       <p>&copy; Rayan Yedes &nbsp; / &nbsp; <a href="contact.html">Contact Rayan</a></p>
     </footer>
   </div>
+
+  <div id="gallery" class="modal" role="dialog" aria-modal="true" aria-labelledby="project-title">
+    <div class="viewer">
+      <div class="viewer-heading">
+        <h3 id="project-title">DKNY City Bag</h3>
+        <button type="button" id="close-image">Close <span aria-hidden="true">&times;</span></button>
+      </div>
+      <img id="large-image" src="assets/dkny-city-bag-300dpi.jpg" alt="">
+    </div>
+  </div>
+
+  <script src="js/menu.js"></script>
+  <script src="js/gallery.js"></script>
 </body>
 </html>

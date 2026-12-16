@@ -46,6 +46,10 @@ nav a:hover, nav .current {
   text-decoration: underline;
 }
 
+.hamburger {
+  display: none;
+}
+
 /* Gallery and page introductions */
 .intro {
   margin: 40px 0 16px;
@@ -74,6 +78,74 @@ img {
   margin: 14px 0 0;
 }
 
+/* Project image viewer */
+.project a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.modal {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(15, 15, 20, 0.94);
+  color: white;
+  align-items: center;
+  justify-content: center;
+}
+
+.viewer {
+  width: 100%;
+  max-width: 800px;
+  margin: auto;
+}
+
+.viewer-heading, #large-image {
+  max-width: 80vh;
+  margin: auto;
+}
+
+.viewer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 6px 12px;
+}
+
+.viewer h3 {
+  font-size: 20px;
+}
+
+#large-image {
+  display: block;
+  cursor: zoom-out;
+}
+
+/* Use the full width on phones and short screens. */
+@media only screen and (max-width: 600px), only screen and (max-height: 600px) {
+  .viewer-heading, #large-image { max-width: 100%; }
+}
+
+.hamburger, #close-image {
+  background-color: transparent;
+  color: inherit;
+  font-weight: bold;
+  border: 1px solid;
+  border-radius: 10px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.hamburger:hover, #close-image:hover {
+  background-color: #4338ca;
+  color: white;
+}
+
 /* Portfolio links */
 .action {
   display: inline-block;
@@ -98,17 +170,37 @@ footer {
   font-size: 14px;
 }
 
-/* Keep the menu on one line on small tablets */
+/* Mobile menu */
 @media only screen and (max-width: 768px) {
-  nav a { margin: 4px 0 4px 8px; }
+  header h1.w3-half {
+    float: left;
+    width: auto;
+    line-height: 44px;
+  }
+  .ready .hamburger {
+    display: block;
+    float: right;
+    margin-right: 8px;
+  }
+  nav.w3-half {
+    clear: both;
+    width: 100%;
+    text-align: left;
+  }
+  .ready nav { display: none; }
+  .ready nav.active { display: block; }
+  nav a {
+    display: block;
+    margin: 0;
+    padding: 10px 0;
+    border-bottom: 1px solid #dcd6cc;
+  }
   .intro h2 { font-size: 36px; }
 }
 
 /* Phone layout */
 @media only screen and (max-width: 600px) {
   header { margin: 20px 0; }
-  nav { text-align: left; }
-  nav a { margin: 12px 12px 0 0; }
   .intro { margin: 26px 0 8px; }
   .project { margin: 0 0 10px; }
 }
