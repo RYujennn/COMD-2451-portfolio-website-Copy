@@ -5,84 +5,79 @@
   <title>Selected work | Rayan Yedes</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;family=Space+Grotesk:wght@600;700&amp;display=swap">
   <link rel="stylesheet" href="css/my-styles.css">
 </head>
 <body>
-  <div class="w3-content">
+  <div class="w3-content" id="work">
     <header class="w3-row-padding">
       <h1 class="w3-half"><a href="index.html">Rayan Yedes</a></h1>
       <button type="button" class="hamburger" id="menu-button" aria-controls="menu" aria-expanded="false">
         <span aria-hidden="true">&#9776;</span> Menu
       </button>
       <nav id="menu" class="w3-half">
-        <a href="index.html#work" class="current">Work</a>
+        <a href="index.html#work" class="current" aria-current="page">Work</a>
         <a href="about.html">About</a>
         <a href="resume.html">Résumé</a>
         <a href="contact.html">Contact</a>
       </nav>
     </header>
 
-    <section class="w3-container intro" id="work">
+    <section class="w3-container intro">
       <h2>Selected work</h2>
-      <p>Four design studies in advertising, interface design, storytelling and visual instructions. Select an image to see it full size.</p>
+      <p>Select an image for a closer look.</p>
     </section>
 
     <section class="w3-row-padding">
-      <article class="w3-col s12 m6 l6 project">
-        <a href="assets/dkny-city-bag-300dpi.jpg" onclick="return openImage(this, 'DKNY City Bag')">
-          <img src="assets/dkny-city-bag-300dpi.jpg" alt="Pencil concept of a DKNY handbag in front of a city skyline.">
+      <article class="w3-half project">
+        <a href="assets/museum-heist-300dpi.jpg" onclick="return openImage(this, 'Museum Heist')">
+          <img src="assets/museum-heist-preview.jpg" alt="A man in a red jacket creeps toward a large diamond on a black pedestal in a museum.">
         </a>
-        <p class="category">Advertising</p>
-        <h3>DKNY City Bag</h3>
-        <p>A structured handbag anchors the poster. The skyline behind its handles connects the product to New York.</p>
+        <p class="category">Video compositing</p>
+        <h3>Museum Heist</h3>
+        <p>I removed the green screen behind the actor and lined up his feet with the museum floor.</p>
       </article>
-      <article class="w3-col s12 m6 l6 project">
-        <a href="assets/pet-care-app-300dpi.jpg" onclick="return openImage(this, 'Pet Care App')">
-          <img src="assets/pet-care-app-300dpi.jpg" alt="Two phone screens show the PawHub home screen and an adoption profile for Milo.">
+      <article class="w3-half project">
+        <a href="assets/scooter-300dpi.jpg" onclick="return openImage(this, 'Kick Scooter')">
+          <img src="assets/scooter-preview.jpg" alt="A three-quarter view of a scooter in Cinema 4D shows the handlebar, deck and two wheels.">
+        </a>
+        <p class="category">3D modeling</p>
+        <h3>Kick Scooter</h3>
+        <p>I built this scooter in Cinema 4D, down to the grooves on the grips and the curve of the rear brake.</p>
+      </article>
+    </section>
+
+    <section class="w3-row-padding">
+      <article class="w3-half project">
+        <a href="assets/pawhub-300dpi.jpg" onclick="return openImage(this, 'PawHub')">
+          <img src="assets/pawhub-preview.jpg" alt="PawHub’s home screen puts Find a Dog and My Pet Care side by side.">
         </a>
         <p class="category">Interface design</p>
-        <h3>Pet Care App</h3>
-        <p>Two mobile screens take a visitor from browsing dogs to meeting Milo and finding the adoption button.</p>
+        <h3>PawHub</h3>
+        <p>I put Find a Dog and My Pet Care next to each other so new visitors and pet owners can start in the same place.</p>
       </article>
-    </section>
-
-    <section class="w3-row-padding">
-      <article class="w3-col s12 m6 l6 project">
-        <a href="assets/popcorn-storyboard-300dpi.jpg" onclick="return openImage(this, 'Popcorn Storyboard')">
-          <img src="assets/popcorn-storyboard-300dpi.jpg" alt="A four-panel storyboard of a microwave popcorn bag being heated and served.">
+      <article class="w3-half project">
+        <a href="assets/wolf-run-300dpi.jpg" onclick="return openImage(this, 'Wolf Run')">
+          <img src="assets/wolf-run-preview.jpg" alt="A gray wolf stretches its legs in midair during a running stride.">
         </a>
-        <p class="category">Visual storytelling</p>
-        <h3>Popcorn Storyboard</h3>
-        <p>Four panels follow a bag from the counter to the microwave and finish with a bowl of popped corn.</p>
+        <p class="category">2D animation</p>
+        <h3>Wolf Run</h3>
+        <p>This is one frame from my run cycle in Adobe Animate. I stretched the wolf’s legs apart just before it lands.</p>
       </article>
-      <article class="w3-col s12 m6 l6 project">
-        <a href="assets/chest-press-300dpi.jpg" onclick="return openImage(this, 'Chest Press')">
-          <img src="assets/chest-press-300dpi.jpg" alt="A seated person uses a chest press machine above the words sit, hold, and push.">
-        </a>
-        <p class="category">Information design</p>
-        <h3>Chest Press</h3>
-        <p>A side view keeps the seat, handles, and weight stack visible. Three short verbs explain the movement.</p>
-      </article>
-    </section>
-
-    <section class="w3-container">
-      <h2>About my work</h2>
-      <p>I’m interested in the decisions that make a design easy to follow, from the position of a button to the order of four storyboard panels.</p>
-      <a class="action" href="about.html">Meet Rayan</a>
     </section>
 
     <footer class="w3-container">
-      <p>&copy; Rayan Yedes &nbsp; / &nbsp; <a href="contact.html">Contact Rayan</a></p>
+      <p>&copy; Rayan Yedes &nbsp; / &nbsp; <a href="contact.html">Contact</a></p>
     </footer>
   </div>
 
   <div id="gallery" class="modal" role="dialog" aria-modal="true" aria-labelledby="project-title">
     <div class="viewer">
       <div class="viewer-heading">
-        <h3 id="project-title">DKNY City Bag</h3>
+        <h3 id="project-title">Museum Heist</h3>
         <button type="button" id="close-image">Close <span aria-hidden="true">&times;</span></button>
       </div>
-      <img id="large-image" src="assets/dkny-city-bag-300dpi.jpg" alt="">
+      <img id="large-image" src="assets/museum-heist-300dpi.jpg" alt="A man in a red jacket creeps toward a large diamond on a black pedestal in a museum.">
     </div>
   </div>
 
